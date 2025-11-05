@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" href="img/FAVICON.jpg">
+</head>
+<body class="bg-[#f3fafa]">
+  <section class="min-h-screen grid md:grid-cols-2">
+
+    <!-- Image -->
+    <div class="relative hidden md:block">
+      <img src="img/Rectangle 100.png" alt="" class="absolute inset-0 w-full h-full object-cover" />
+    </div>
+
+    <!-- Form keseluruhan-->
+    <div class="flex items-center justify-center px-6 py-12">
+      <div class="w-full max-w-md">
+
+        <!-- Logo -->
+        <div class="mb-6 flex items-center gap-2">
+          <img src="img/logo tugas 4.png" alt="" class="h-50"/>
+        </div>
+
+        <!-- Heading -->
+         <h1 class="text-2xl font-bold mb-4">NEW ACCOUNT</h1>
+         <p class="mt-1 text-sm text-gray-600 mb-4">Hi, Ayo bergabung bersama kami  menjadi mitra Insania Sinergia</p>
+             
+         <div class="bg-white shadow-md p-6 rounded-lg">
+             <form class="mt-6 space-y-4">
+                <div class="space-y-3">
+                    <p class="font-semibold">Nama</p>
+                    <input type="text" class="w-full rounded-full bg-gray-200/80 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[var(--brand)]" />
+                    <p class="font-semibold">Alamat Email</p>
+                    <input type="email" class="w-full rounded-full bg-gray-200/80 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[var(--brand)]" />
+                    <p class="font-semibold">Password</p>
+                    <input type="password" class="w-full rounded-full bg-gray-200/80 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[var(--brand)]" />
+                    <p class="font-semibold">Konfirmasi Password</p>
+                    <input type="password" class="w-full rounded-full bg-gray-200/80 px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-[var(--brand)]" />
+                </div>
+                
+                <button type="submit" class="w-full rounded-full px-4 py-2.5 text-white font-semibold transition bg-teal-500">Buat akun</button>
+                
+                <button type="button" class="w-full rounded-full border border-gray-400/70 bg-white px-4 py-2.5 text-sm font-medium hover:bg-gray-50 transition flex items-center justify-center gap-2">
+                    Daftar dengan google
+                </button>
+                
+                <p class="text-xs font-bold text-gray-700 text-center">Sudah Punya akun? <a href="#" class="text-teal-700">login</a></p>
+            </form>
+         </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
